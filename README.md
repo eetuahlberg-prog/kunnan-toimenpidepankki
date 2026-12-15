@@ -1,6 +1,6 @@
 # Ilmastosuunnitelman toimenpiteiden päivitys
 
-Kokeiluversio 0.8, 9.11.2026. Yhteinen toimenpidepankki ja valmistelun tuki kunnille. Demo on tarkoitettu kokeiltavaksi ennen julkaisua; tätä versiota ei ole julkaistu GitHubiin.
+Kokeiluversio 0.8, 9.11.2026. Yhteinen toimenpidepankki ja valmistelun tuki kunnille.
 
 ## Käyttö
 
